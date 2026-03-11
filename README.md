@@ -1,12 +1,13 @@
-# ⚡ Hi there, I'm Farras Subahan  
-**🎓 Informatics Student | 💻 Laravel Developer**
+# ⚡ Hi there, I'm Farras Subahan
 
-I am an **Informatics Student** and a **Web Developer** focused on building applications with Laravel. Currently, I am expanding my knowledge through real-world experience and hands-on projects.
+🎓 **Informatics Student** | 💻 **Laravel Backend Enthusiast** | 🌐 **Aspiring Fullstack Developer**
 
-- 🏢 Interning at **IGP & AGI Karawang** (Working with Laravel & PostgreSQL).
-- 🛠️ Focusing on: **Laravel**, Database Strategy, and Server-side Processing.
-- 🧠 Learning: **TypeScript**, **React**, and modern web architecture.
-- 🎯 Goal: To grow into a reliable Fullstack Developer.
+I am an **Informatics Student** and a **Web Developer** focused on building applications with **Laravel**. Currently, I am expanding my knowledge through **real-world experience and hands-on projects**, with a deep focus on mastering **backend architecture** and database strategy.
+
+- 📖 **Core Focus:** Deepening my expertise in **Laravel Backend** and server-side logic.
+- 🛠️ **Current Learning:** Mastering Query Builder, database optimization, and getting started with **Laravel**.
+- 🚀 **Goals:** Developing scalable systems and evolving into a proficient **Fullstack Developer**.
+- 📝 **Side Projects:** Building backend-driven applications to solve real-world problems and practice clean code.
 
 ---
 
@@ -14,7 +15,7 @@ I am an **Informatics Student** and a **Web Developer** focused on building appl
 
 **💻 Core Development**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=laravel,php,js,ts,python" alt="Backend & Logic" />
+  <img src="https://skillicons.dev/icons?i=laravel,php,js,python" alt="Backend & Logic" />
 </p>
 
 **🎨 Frontend & Styling**
