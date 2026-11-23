@@ -32,10 +32,18 @@ I am an **Informatics Student** and a **Web Developer** focused on building appl
 
 ### 📈 GitHub Stats
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/Farrassubahan">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Farrassubahan&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Farrassubahan&layout=compact&langs_count=8&theme=algolia"/>
+    <img
+      height="180em"
+      src="https://github-readme-stats.vercel.app/api?username=Farrassubahan&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"
+      alt="GitHub Stats"
+    />
+    <img
+      height="180em"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Farrassubahan&layout=compact&langs_count=8&theme=algolia"
+      alt="Top Languages"
+    />
   </a>
 </p>
 
