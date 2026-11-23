@@ -35,14 +35,9 @@ I am an **Informatics Student** and a **Web Developer** focused on building appl
 <p align="center">
   <a href="https://github.com/Farrassubahan">
     <img
-      height="180em"
-      src="https://github-readme-stats.vercel.app/api?username=Farrassubahan&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"
-      alt="GitHub Stats"
-    />
-    <img
-      height="180em"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Farrassubahan&layout=compact&langs_count=8&theme=algolia"
-      alt="Top Languages"
+      src="https://github-readme-activity-graph.vercel.app/graph?username=Farrassubahan&bg_color=050f2c&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true&custom_title=Farras%20Subahan's%20GitHub%20Activity"
+      width="100%"
+      alt="GitHub Activity Graph"
     />
   </a>
 </p>
