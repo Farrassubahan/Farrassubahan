@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="g_ship" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00ADD8"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="22" fill="#09131F"/>
+  <rect x="2" y="2" width="96" height="96" rx="20" fill="none" stroke="#00ADD8" stroke-width="3" stroke-opacity="0.7"/>
+  <path d="M50 16c14 14 18 30 18 46l-18-8-18 8c0-16 4-32 18-46z" fill="url(#g_ship)"/>
+  <circle cx="50" cy="42" r="7" fill="#09131F"/>
+  <path d="M32 56l-10 14 14-4M68 56l10 14-14-4" fill="#38BDF8"/>
+  <path d="M44 68l6 14 6-14" fill="#FACC15"/>
+</svg>
