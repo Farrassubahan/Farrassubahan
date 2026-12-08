@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Portofolio Farras",
+    "repo": "Farrassubahan/Portofolio-Farras",
+    "logo": "portfolio.svg",
+    "description": "Personal web portfolio showcasing projects, skills, and developer journey.",
+    "tags": ["React 19", "Tailwind", "Vite"]
+  },
+  {
+    "name": "BPROTIC Web Academy",
+    "repo": "Farrassubahan/FundamentalWeb---app",
+    "logo": "web-academy.png",
+    "description": "Offline-first mobile app to learn HTML, CSS & JS with gamified lessons.",
+    "tags": ["Expo", "React Native", "TypeScript"]
+  },
+  {
+    "name": "BPROTIC Sempoa",
+    "repo": "Farrassubahan/SEMPOA-BPROTIC",
+    "logo": "sempoa.png",
+    "description": "Offline-first interactive mental arithmetic and abacus training mobile app.",
+    "tags": ["Expo", "React Native", "TypeScript"]
+  },
+  {
+    "name": "BPROTIC Course Portal",
+    "repo": "Farrassubahan/bprotic-online-course",
+    "logo": "bprotic-course.svg",
+    "description": "Online syllabus portal for BPROTIC web and mobile development courses.",
+    "tags": ["JavaScript", "Bootstrap", "HTML5"]
+  },
+  {
+    "name": "Starship Data Plane",
+    "repo": "Farrassubahan/StarShip---Data-Plant",
+    "logo": "starship.svg",
+    "description": "Cloud computing data plane backend service built cleanly with Go stdlib.",
+    "tags": ["Go", "Cloud", "REST API"]
+  },
+  {
+    "name": "Job Queue Simulator",
+    "repo": "Farrassubahan/php-job-queue-simulator",
+    "logo": "job-queue.svg",
+    "description": "Background job queue engine with CLI worker daemon, retries, and DLQ.",
+    "tags": ["PHP", "MySQL", "CLI Worker"]
+  },
+  {
+    "name": "PHP API Client-Server",
+    "repo": "Farrassubahan/php-api-client-server-architecture",
+    "logo": "php-api.svg",
+    "description": "Native PHP REST API server paired with a modular cURL MVC client app.",
+    "tags": ["Native PHP", "REST API", "cURL"]
+  },
+  {
+    "name": "L Farpus Library",
+    "repo": "Farrassubahan/Perpustakaan-Laravel-5",
+    "logo": "library.svg",
+    "description": "Library information and circulation management system built on Laravel.",
+    "tags": ["Laravel", "MySQL", "Bootstrap"]
+  },
+  {
+    "name": "DineTrack Reservasi API",
+    "repo": "Farrassubahan/reservasiapi",
+    "logo": "reservasi.svg",
+    "description": "Restaurant table booking & menu pre-order API with Midtrans and JWT auth.",
+    "tags": ["Laravel 10", "Midtrans", "JWT Auth"]
+  },
+  {
+    "name": "Pengaduan FH Unsika",
+    "repo": "Farrassubahan/web-pengaduan-FH-Unsika",
+    "logo": "fh-unsika.svg",
+    "description": "Faculty of Law complaint and reporting web portal built with Laravel 11.",
+    "tags": ["Laravel 11", "Blade", "MySQL"]
+  },
+  {
+    "name": "Unbound Social FE",
+    "repo": "Farrassubahan/unbound-FE",
+    "logo": "unbound.svg",
+    "description": "Modern social media React web app with feeds, profiles, and dark mode.",
+    "tags": ["React", "Tailwind", "shadcn/ui"]
+  },
+  {
+    "name": "Cute Premium Photobooth",
+    "repo": "Farrassubahan/Fotobooth",
+    "logo": "fotobooth.svg",
+    "description": "Client-side camera photobooth web app with glassmorphic UI and 10 themes.",
+    "tags": ["JavaScript", "Canvas API", "CSS3"]
+  }
+]
