@@ -1,5 +1,20 @@
 [
   {
+    "name": "Portal AGI — Alat Ukur QC",
+    "repo": "PT Asano Gear Indonesia / portal-agi",
+    "private": true,
+    "url": "https://github.com/Farrassubahan",
+    "logo": "portalagi.svg",
+    "description": "Continued & scaled QC metrology, calibration tracking & certificate portal.",
+    "tags": ["Maintainer", "Laravel 8", "PostgreSQL"],
+    "status_label": "Enterprise • Active",
+    "languages": {
+      "PHP": 62,
+      "Blade": 24,
+      "JavaScript": 14
+    }
+  },
+  {
     "name": "Portofolio Farras",
     "repo": "Farrassubahan/Portofolio-Farras",
     "logo": "portfolio.svg",
@@ -82,5 +97,12 @@
     "logo": "fotobooth.svg",
     "description": "Client-side camera photobooth web app with glassmorphic UI and 10 themes.",
     "tags": ["JavaScript", "Canvas API", "CSS3"]
+  },
+  {
+    "name": "Auto Clicker GUI",
+    "repo": "Farrassubahan/auto-clicker-python",
+    "logo": "auto-clicker.svg",
+    "description": "Target-window automated desktop clicker built with Python & Tkinter.",
+    "tags": ["Python", "Tkinter", "PyAutoGUI"]
   }
 ]
