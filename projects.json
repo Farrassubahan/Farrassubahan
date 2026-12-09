@@ -45,9 +45,17 @@
   {
     "name": "Starship Data Plane",
     "repo": "Farrassubahan/StarShip---Data-Plant",
+    "private": true,
+    "url": "https://github.com/Farrassubahan",
     "logo": "starship.svg",
     "description": "Cloud computing data plane backend service built cleanly with Go stdlib.",
-    "tags": ["Go", "Cloud", "REST API"]
+    "tags": ["Go", "Cloud", "REST API"],
+    "status_label": "Private • Go Service",
+    "languages": {
+      "Go": 69,
+      "PowerShell": 20,
+      "Shell": 9
+    }
   },
   {
     "name": "Job Queue Simulator",
