@@ -24,19 +24,19 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Farrassubahan&hide_border=true&background=131A22&stroke=6EC1BC&ring=52B788&fire=6EC1BC&currStreakLabel=6EC1BC&sideLabels=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=52606D&titleColor=6EC1BC&card_width=1180" />
-  <img width="100%" src="https://streak-stats.demolab.com/?user=Farrassubahan&hide_border=true&background=FFFFFF&stroke=2A8A84&ring=2D8A5E&fire=2A8A84&currStreakLabel=2A8A84&sideLabels=57606A&currStreakNum=1F2328&sideNums=1F2328&dates=8C959F&titleColor=2A8A84&card_width=1180" alt="Farras's GitHub Streak" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Farrassubahan&hide_border=true&background=131A22&stroke=38BDF8&ring=34D399&fire=FBBF24&currStreakLabel=38BDF8&sideLabels=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=52606D&titleColor=38BDF8&card_width=1180" />
+  <img width="100%" src="https://streak-stats.demolab.com/?user=Farrassubahan&hide_border=true&background=FFFFFF&stroke=0284C7&ring=059669&fire=D97706&currStreakLabel=0284C7&sideLabels=57606A&currStreakNum=1F2328&sideNums=1F2328&dates=8C959F&titleColor=0284C7&card_width=1180" alt="Farras's GitHub Streak" />
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api?username=Farrassubahan&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=6EC1BC&icon_color=52B788&text_color=8B949E&bg_color=131A22&card_width=500" />
-  <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api?username=Farrassubahan&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=2A8A84&icon_color=2D8A5E&text_color=1F2328&bg_color=FFFFFF&card_width=500" alt="Farras's GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api?username=Farrassubahan&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=38BDF8&icon_color=FBBF24&text_color=8B949E&bg_color=131A22&card_width=500" />
+  <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api?username=Farrassubahan&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=0284C7&icon_color=D97706&text_color=1F2328&bg_color=FFFFFF&card_width=500" alt="Farras's GitHub Stats" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/top-langs/?username=Farrassubahan&layout=compact&langs_count=8&hide_border=true&title_color=6EC1BC&text_color=8B949E&bg_color=131A22&card_width=500" />
-  <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api/top-langs/?username=Farrassubahan&layout=compact&langs_count=8&hide_border=true&title_color=2A8A84&text_color=1F2328&bg_color=FFFFFF&card_width=500" alt="Top Languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/top-langs/?username=Farrassubahan&layout=compact&langs_count=8&hide_border=true&title_color=34D399&text_color=8B949E&bg_color=131A22&card_width=500" />
+  <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api/top-langs/?username=Farrassubahan&layout=compact&langs_count=8&hide_border=true&title_color=059669&text_color=1F2328&bg_color=FFFFFF&card_width=500" alt="Top Languages" />
 </picture>
 
 </div>
@@ -45,9 +45,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/output/snake-dark.svg?v=20261209_01" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/output/snake-light.svg?v=20261209_01" />
-  <img width="100%" alt="Contribution Snake" src="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/output/snake-light.svg?v=20261209_01" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/output/snake-dark.svg?v=20261209_03" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/output/snake-light.svg?v=20261209_03" />
+  <img width="100%" alt="Contribution Snake" src="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/output/snake-light.svg?v=20261209_03" />
 </picture>
 
 </div>
@@ -58,9 +58,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/projects/projects.svg?v=20261209_01" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/projects/projects-light.svg?v=20261209_01" />
-  <img width="100%" src="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/projects/projects.svg?v=20261209_01" alt="Featured Projects" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/projects/projects.svg?v=20261209_03" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/projects/projects-light.svg?v=20261209_03" />
+  <img width="100%" src="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/projects/projects.svg?v=20261209_03" alt="Featured Projects" />
 </picture>
 
 </div>
