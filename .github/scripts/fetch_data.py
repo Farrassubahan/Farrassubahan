@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Merge projects.json (user-curated) with live GitHub repository metadata.
-Intended to run in GitHub Actions with GITHUB_TOKEN; writes merged.json.
+Skips GitHub API lookups for internal/private projects marked with "private": true.
 """
 
 import json
@@ -32,6 +32,13 @@ def main() -> None:
         repo = project.get("repo", "").strip()
         repo = repo.replace("https://github.com/", "").replace("http://github.com/", "").rstrip("/")
         project["repo"] = repo
+
+        if project.get("private"):
+            project.setdefault("stars", 0)
+            project.setdefault("languages", {})
+            project.setdefault("pushed_at", None)
+            continue
+
         try:
             info = gh_get(f"https://api.github.com/repos/{repo}")
             project["stars"] = info.get("stargazers_count", 0)
