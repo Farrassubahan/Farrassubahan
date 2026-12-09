@@ -7,21 +7,31 @@ Skips GitHub API lookups for internal/private projects marked with "private": tr
 import json
 import os
 import sys
+import time
 import urllib.request
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 
-def gh_get(url: str) -> dict:
+def gh_get(url: str, retries: int = 3) -> dict:
     headers = {
         "Accept": "application/vnd.github+json",
         "User-Agent": "farras-projects-panel",
     }
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        return json.load(resp)
+    last_err: Exception | None = None
+    for attempt in range(retries):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                return json.load(resp)
+        except Exception as exc:
+            last_err = exc
+            if attempt < retries - 1:
+                time.sleep(1.0 * (attempt + 1))
+    assert last_err is not None
+    raise last_err
 
 
 def main() -> None:
