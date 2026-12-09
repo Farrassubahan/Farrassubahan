@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Generate calm, theme-matched project showcase SVGs (projects.svg & projects-light.svg).
-Supports both public GitHub repositories and internal/enterprise projects.
+Generate theme-matched project showcase SVGs (projects.svg & projects-light.svg)
+with authentic per-language donut colors and multi-color tech tag pills.
 """
 
 import base64
@@ -18,45 +18,67 @@ THEMES = {
         "BG": "#0D1117",
         "PANEL": "#131A22",
         "PANEL_BAR": "#17202A",
-        "TEAL": "#6EC1BC",
-        "GREEN": "#52B788",
-        "STEEL": "#7FA8B8",
+        "TEAL": "#38BDF8",
+        "GREEN": "#34D399",
+        "GOLD": "#FBBF24",
+        "CORAL": "#FB7185",
         "TEXT": "#E6EDF3",
         "MUTED": "#8B949E",
         "DIM": "#52606D",
-        "STROKE": "rgba(110,193,188,0.22)",
+        "STROKE": "rgba(148,163,184,0.22)",
         "BARLINE": "rgba(139,148,158,0.14)",
         "RING_BG": "rgba(139,148,158,0.15)",
-        "PILL_BG": "rgba(110,193,188,0.12)",
-        "PILL_STROKE": "rgba(110,193,188,0.32)",
-        "PILL_TX": "#7DD3C8",
-        "ROLE_BG": "rgba(82,183,136,0.14)",
-        "ROLE_STROKE": "rgba(82,183,136,0.38)",
-        "ROLE_TX": "#52B788",
         "MONO_TX": "#E6EDF3",
-        "DONUT": ["#6EC1BC", "#52B788", "#7FA8B8", "#94A3B8", "#64748B", "#475569"],
+        "LANG": {
+            "PHP": "#818CF8",
+            "Blade": "#FB7185",
+            "JavaScript": "#FACC15",
+            "TypeScript": "#38BDF8",
+            "Go": "#22D3EE",
+            "Python": "#34D399",
+            "HTML": "#FB923C",
+            "CSS": "#F472B6",
+            "PowerShell": "#60A5FA",
+            "Shell": "#A3E635",
+            "Batchfile": "#FBBF24",
+            "Other": "#94A3B8",
+        },
+        "FALLBACK": ["#38BDF8", "#34D399", "#FACC15", "#FB7185", "#818CF8", "#FB923C"],
+        "TAG_ALPHA_BG": "0.14",
+        "TAG_ALPHA_ST": "0.38",
     },
     "light": {
         "BG": "#F6F8FA",
         "PANEL": "#FFFFFF",
         "PANEL_BAR": "#F1F5F8",
-        "TEAL": "#2A8A84",
-        "GREEN": "#2D8A5E",
-        "STEEL": "#4F7D8C",
+        "TEAL": "#0284C7",
+        "GREEN": "#059669",
+        "GOLD": "#D97706",
+        "CORAL": "#E11D48",
         "TEXT": "#1F2328",
         "MUTED": "#57606A",
         "DIM": "#8C959F",
-        "STROKE": "rgba(42,138,132,0.24)",
+        "STROKE": "rgba(31,35,40,0.14)",
         "BARLINE": "rgba(31,35,40,0.08)",
         "RING_BG": "rgba(100,116,139,0.18)",
-        "PILL_BG": "rgba(42,138,132,0.09)",
-        "PILL_STROKE": "rgba(42,138,132,0.28)",
-        "PILL_TX": "#2A8A84",
-        "ROLE_BG": "rgba(45,138,94,0.10)",
-        "ROLE_STROKE": "rgba(45,138,94,0.32)",
-        "ROLE_TX": "#2D8A5E",
         "MONO_TX": "#FFFFFF",
-        "DONUT": ["#2A8A84", "#2D8A5E", "#4F7D8C", "#64748B", "#94A3B8", "#CBD5E1"],
+        "LANG": {
+            "PHP": "#4F46E5",
+            "Blade": "#E11D48",
+            "JavaScript": "#CA8A04",
+            "TypeScript": "#0284C7",
+            "Go": "#0891B2",
+            "Python": "#059669",
+            "HTML": "#EA580C",
+            "CSS": "#DB2777",
+            "PowerShell": "#2563EB",
+            "Shell": "#65A30D",
+            "Batchfile": "#D97706",
+            "Other": "#64748B",
+        },
+        "FALLBACK": ["#0284C7", "#059669", "#CA8A04", "#E11D48", "#4F46E5", "#EA580C"],
+        "TAG_ALPHA_BG": "0.10",
+        "TAG_ALPHA_ST": "0.34",
     },
 }
 
@@ -71,6 +93,38 @@ MONO_FONT = "ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', m
 
 def esc(value: object) -> str:
     return html.escape(str(value), quote=True)
+
+
+def hex_to_rgba(hex_col: str, alpha: str) -> str:
+    h = hex_col.lstrip("#")
+    r, g, b = int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16)
+    return f"rgba({r},{g},{b},{alpha})"
+
+
+def lang_color(lang: str, idx: int, th: dict) -> str:
+    return th["LANG"].get(lang) or th["FALLBACK"][idx % len(th["FALLBACK"])]
+
+
+def tag_color(tag: str, th: dict) -> str:
+    low = tag.lower()
+    lang = th["LANG"]
+    if any(k in low for k in ("laravel", "blade")):
+        return lang["Blade"]
+    if any(k in low for k in ("php", "jwt", "cli")):
+        return lang["PHP"]
+    if any(k in low for k in ("javascript", "canvas", "vite")):
+        return lang["JavaScript"]
+    if any(k in low for k in ("react", "typescript", "tailwind", "expo")):
+        return lang["TypeScript"]
+    if any(k in low for k in ("go", "cloud", "rest", "curl")):
+        return lang["Go"]
+    if any(k in low for k in ("python", "tkinter", "pyautogui", "postgres", "mysql", "maintainer")):
+        return lang["Python"]
+    if any(k in low for k in ("html", "midtrans", "bootstrap")):
+        return lang["HTML"]
+    if any(k in low for k in ("css", "shadcn")):
+        return lang["CSS"]
+    return th["TEAL"]
 
 
 def rel_time(iso: str | None) -> str:
@@ -134,7 +188,7 @@ def wrap_text(text: str, max_chars: int = 44, max_lines: int = 2) -> list[str]:
     return lines
 
 
-def donut_segments(languages: dict, cx: int, cy: int, r: int, begin: float, palette: list[str]) -> tuple[str, list]:
+def donut_segments(languages: dict, cx: int, cy: int, r: int, begin: float, th: dict) -> tuple[str, list]:
     total = sum(languages.values()) or 1
     entries = sorted(languages.items(), key=lambda kv: -kv[1])[:4]
     other = total - sum(v for _, v in entries)
@@ -148,7 +202,7 @@ def donut_segments(languages: dict, cx: int, cy: int, r: int, begin: float, pale
     for i, (lang, val) in enumerate(entries):
         frac = val / total
         seg = frac * circumference
-        col = palette[i % len(palette)]
+        col = lang_color(lang, i, th)
         out.append(
             f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{col}" stroke-width="8.5" '
             f'stroke-dasharray="{seg:.2f} {circumference - seg:.2f}" stroke-dashoffset="{-offset:.2f}" '
@@ -174,18 +228,22 @@ def render_card(project: dict, x: int, y: int, idx: int, th: dict) -> str:
     is_private = bool(project.get("private"))
     href = project.get("url") or (f"https://github.com/{esc(repo)}" if not is_private else "https://github.com/Farrassubahan")
 
+    langs = project.get("languages") or {}
+    top_lang = max(langs.items(), key=lambda kv: kv[1])[0] if langs else ""
+    accent_col = lang_color(top_lang, idx, th) if top_lang else th["TEAL"]
+
     a(f'<a href="{esc(href)}" target="_blank">')
     a(f'<g opacity="0" transform="translate({x},{y})">')
     a(f'<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="{begin:.2f}s" fill="freeze"/>')
 
-    # Clean, calm card container
+    # Card shell with subtle top language accent bar
     a(f'<rect width="{CARD_W}" height="{CARD_H}" rx="12" fill="{th["PANEL"]}" stroke="{th["STROKE"]}" stroke-width="1"/>')
     a(f'<rect width="{CARD_W}" height="30" rx="12" fill="{th["PANEL_BAR"]}"/>')
     a(f'<rect y="18" width="{CARD_W}" height="12" fill="{th["PANEL_BAR"]}"/>')
     a(f'<line x1="0" y1="30" x2="{CARD_W}" y2="30" stroke="{th["BARLINE"]}"/>')
-    a(f'<text x="16" y="19" font-family="{MONO_FONT}" font-size="10" fill="{th["MUTED"]}"><tspan fill="{th["TEAL"]}">&#8226;</tspan> {esc(repo)}</text>')
+    a(f'<text x="16" y="19" font-family="{MONO_FONT}" font-size="10" fill="{th["MUTED"]}"><tspan fill="{accent_col}">&#8226;</tspan> {esc(repo)}</text>')
 
-    # Activity indicator dot (active if private active or pushed <= 30d)
+    # Activity indicator dot
     days = 999
     pushed_at = project.get("pushed_at") or ""
     if pushed_at:
@@ -209,7 +267,7 @@ def render_card(project: dict, x: int, y: int, idx: int, th: dict) -> str:
     else:
         initial = esc((project.get("name") or "?")[0].upper())
         a(
-            f'<rect x="16" y="44" width="40" height="40" rx="9" fill="{th["TEAL"]}" opacity="0.9"/>'
+            f'<rect x="16" y="44" width="40" height="40" rx="9" fill="{accent_col}" opacity="0.9"/>'
             f'<text x="36" y="71" text-anchor="middle" font-size="20" font-weight="700" fill="{th["MONO_TX"]}">{initial}</text>'
         )
 
@@ -217,20 +275,19 @@ def render_card(project: dict, x: int, y: int, idx: int, th: dict) -> str:
     name = esc(project.get("name", "unnamed"))
     a(f'<text x="68" y="61" font-family="{SANS_FONT}" font-size="16" font-weight="700" fill="{th["TEXT"]}">{name}</text>')
 
-    # Description (max 2 lines, bounded left of donut legend)
+    # Description
     for i, line in enumerate(wrap_text(project.get("description", ""), max_chars=44)):
         a(f'<text x="68" y="{80 + i * 16}" font-family="{SANS_FONT}" font-size="11.5" fill="{th["MUTED"]}">{esc(line)}</text>')
 
-    # Tech pills
+    # Multi-color semantic tech pills
     tx = 68.0
     for tag in (project.get("tags") or [])[:3]:
         tw = len(tag) * 6.5 + 16
-        is_role_tag = tag.lower() == "maintainer"
-        p_bg = th["ROLE_BG"] if is_role_tag else th["PILL_BG"]
-        p_st = th["ROLE_STROKE"] if is_role_tag else th["PILL_STROKE"]
-        p_tx = th["ROLE_TX"] if is_role_tag else th["PILL_TX"]
+        t_col = tag_color(tag, th)
+        p_bg = hex_to_rgba(t_col, th["TAG_ALPHA_BG"])
+        p_st = hex_to_rgba(t_col, th["TAG_ALPHA_ST"])
         a(f'<rect x="{tx:.0f}" y="118" width="{tw:.0f}" height="18" rx="9" fill="{p_bg}" stroke="{p_st}"/>')
-        a(f'<text x="{tx + tw / 2:.0f}" y="130.5" text-anchor="middle" font-family="{MONO_FONT}" font-size="9.5" font-weight="600" fill="{p_tx}">{esc(tag)}</text>')
+        a(f'<text x="{tx + tw / 2:.0f}" y="130.5" text-anchor="middle" font-family="{MONO_FONT}" font-size="9.5" font-weight="600" fill="{t_col}">{esc(tag)}</text>')
         tx += tw + 7
 
     # Bottom metadata row
@@ -244,15 +301,14 @@ def render_card(project: dict, x: int, y: int, idx: int, th: dict) -> str:
         stars = project.get("stars", 0)
         a(
             f'<text x="68" y="155" font-family="{MONO_FONT}" font-size="10.5" fill="{th["MUTED"]}">'
-            f'<tspan fill="{th["TEAL"]}">&#9733;</tspan> {stars}'
+            f'<tspan fill="{th["GOLD"]}">&#9733;</tspan> {stars}'
             f'<tspan fill="{th["DIM"]}" dx="14">updated {rel_time(pushed_at)}</tspan></text>'
         )
 
     # Language donut chart
-    langs = project.get("languages") or {}
     if langs:
         cx, cy, r = CARD_W - 56, CARD_H // 2 + 6, 26
-        segs, legend = donut_segments(langs, cx, cy, r, begin + 0.2, th["DONUT"])
+        segs, legend = donut_segments(langs, cx, cy, r, begin + 0.2, th)
         a(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{th["RING_BG"]}" stroke-width="8.5"/>')
         a(segs)
         top = legend[0]
@@ -284,12 +340,14 @@ def build_svg(projects: list[dict], theme: str) -> str:
     a(
         f'<defs><linearGradient id="{gid}" x1="0" y1="0" x2="1" y2="0">'
         f'<stop offset="0%" stop-color="{th["TEAL"]}"/>'
-        f'<stop offset="100%" stop-color="{th["GREEN"]}"/>'
+        f'<stop offset="35%" stop-color="{th["GREEN"]}"/>'
+        f'<stop offset="70%" stop-color="{th["GOLD"]}"/>'
+        f'<stop offset="100%" stop-color="{th["CORAL"]}"/>'
         f"</linearGradient></defs>"
     )
     a(f'<text x="{MARGIN + 6}" y="20" font-family="{MONO_FONT}" font-size="11" letter-spacing="2" font-weight="700" fill="{th["TEAL"]}">PROJECTS.LIST</text>')
     a(f'<text x="{MARGIN + 140}" y="20" font-family="{MONO_FONT}" font-size="10.5" fill="{th["DIM"]}">Selected &amp; maintained systems ({len(projects)})</text>')
-    a(f'<line x1="{MARGIN}" y1="31" x2="{W - MARGIN}" y2="31" stroke="url(#{gid})" stroke-width="1.5" opacity="0.7"/>')
+    a(f'<line x1="{MARGIN}" y1="31" x2="{W - MARGIN}" y2="31" stroke="url(#{gid})" stroke-width="1.5" opacity="0.8"/>')
 
     for i, project in enumerate(projects):
         x = MARGIN + (i % 2) * (CARD_W + GAP)
