@@ -106,11 +106,11 @@ def chip(x: int, y: int, w: int, icon_svg: str, label: str, t: dict) -> str:
 def build_svg(theme_name: str, dither_d: str) -> str:
     t = THEMES[theme_name]
 
-    briefcase_icon = (
+    grad_cap_icon = (
         f'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="{t["teal"]}" '
         f'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
-        f'<rect x="2" y="7" width="20" height="14" rx="2"/>'
-        f'<path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>'
+        f'<path d="M22 10v6M2 10l10-5 10 5-10 5z"/>'
+        f'<path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>'
     )
     code_icon = (
         f'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="{t["green"]}" '
@@ -125,9 +125,9 @@ def build_svg(theme_name: str, dither_d: str) -> str:
     )
 
     chips = "\n".join([
-        chip(304, 272, 220, briefcase_icon, "Intern @ IGP / AGI Group", t),
-        chip(538, 272, 294, code_icon, "Laravel • React • TypeScript • Go", t),
-        chip(846, 272, 198, compass_icon, "Karawang, Indonesia", t),
+        chip(304, 272, 234, grad_cap_icon, "Informatics @ UBP Karawang", t),
+        chip(552, 272, 294, code_icon, "Laravel • React • TypeScript • Go", t),
+        chip(860, 272, 198, compass_icon, "Karawang, Indonesia", t),
     ])
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 344" width="100%" height="100%" role="img" aria-label="Muhammad Farras Subahan Profile Banner">
@@ -184,7 +184,7 @@ def build_svg(theme_name: str, dither_d: str) -> str:
   <line x1="304" y1="162" x2="1140" y2="162" stroke="{t['divider']}" stroke-width="1"/>
 
   <!-- Concise bio -->
-  <text x="304" y="196" font-family="{SANS_FONT}" font-size="14.5" fill="{t['muted']}">Informatics Student at Universitas Buana Perjuangan Karawang &amp; Web Developer Intern at IGP / AGI Group.</text>
+  <text x="304" y="196" font-family="{SANS_FONT}" font-size="14.5" fill="{t['muted']}">Informatics Engineering Student at Universitas Buana Perjuangan Karawang, Indonesia.</text>
   <text x="304" y="221" font-family="{SANS_FONT}" font-size="14.5" fill="{t['muted']}">Building scalable Laravel systems, clean database schemas, and modern responsive web applications.</text>
 
   <!-- Bottom info chips -->
