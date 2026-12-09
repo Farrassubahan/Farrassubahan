@@ -1,8 +1,8 @@
 <!-- ===== HERO BANNER ===== -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/main/dark.svg?v=20261209_01" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/main/light.svg?v=20261209_01" />
-  <img width="100%" alt="Muhammad Farras Subahan" src="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/main/dark.svg?v=20261209_01" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/main/dark.svg?v=20261209_02" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/main/light.svg?v=20261209_02" />
+  <img width="100%" alt="Muhammad Farras Subahan" src="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/main/dark.svg?v=20261209_02" />
 </picture>
 
 <br/><br/>
