@@ -22,6 +22,35 @@
     "tags": ["Docker", "Cloudflare", "Zero-Trust"]
   },
   {
+    "name": "Journal Publishing Portal",
+    "repo": "Farrassubahan/journal",
+    "private": true,
+    "url": "https://github.com/Farrassubahan",
+    "logo": "journal.svg",
+    "description": "Academic journal publishing & peer-review management portal built on Laravel 11.",
+    "tags": ["Laravel 11", "PHP", "MySQL"],
+    "status_label": "Private • Laravel 11",
+    "languages": {
+      "PHP": 58,
+      "Blade": 32,
+      "JavaScript": 10
+    }
+  },
+  {
+    "name": "Meowvement — 3D Horror",
+    "repo": "azdharsyahputra/001-Meowvement",
+    "private": true,
+    "url": "https://github.com/Farrassubahan",
+    "logo": "meowvement.svg",
+    "description": "3D Indonesian folk horror game in Godot 4 with custom shaders & sanity system.",
+    "tags": ["Godot 4", "GDScript", "GDShader"],
+    "status_label": "Private • Godot 4 Game",
+    "languages": {
+      "GDScript": 97,
+      "GDShader": 3
+    }
+  },
+  {
     "name": "Starship Data Plane",
     "repo": "Farrassubahan/StarShip---Data-Plant",
     "private": true,
