@@ -41,6 +41,8 @@ THEMES = {
             "PowerShell": "#60A5FA",
             "Shell": "#A3E635",
             "Dockerfile": "#38BDF8",
+            "GDScript": "#38BDF8",
+            "GDShader": "#A78BFA",
             "Batchfile": "#FBBF24",
             "Other": "#94A3B8",
         },
@@ -75,6 +77,8 @@ THEMES = {
             "PowerShell": "#2563EB",
             "Shell": "#65A30D",
             "Dockerfile": "#0284C7",
+            "GDScript": "#0284C7",
+            "GDShader": "#7C3AED",
             "Batchfile": "#D97706",
             "Other": "#64748B",
         },
@@ -114,12 +118,14 @@ def tag_color(tag: str, th: dict) -> str:
         return th["GREEN"]
     if any(k in low for k in ("cloudflare", "grafana", "prometheus")):
         return lang["HTML"]
-    if any(k in low for k in ("docker", "nginx", "container")):
+    if any(k in low for k in ("godot", "docker", "nginx", "container")):
         return th["TEAL"]
+    if any(k in low for k in ("gdscript", "php", "jwt", "cli")):
+        return lang["PHP"]
+    if any(k in low for k in ("gdshader", "shader")):
+        return th["GOLD"]
     if any(k in low for k in ("laravel", "blade")):
         return lang["Blade"]
-    if any(k in low for k in ("php", "jwt", "cli")):
-        return lang["PHP"]
     if any(k in low for k in ("javascript", "canvas", "vite")):
         return lang["JavaScript"]
     if any(k in low for k in ("react", "typescript", "tailwind", "expo")):
