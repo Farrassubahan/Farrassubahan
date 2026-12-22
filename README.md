@@ -58,9 +58,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/projects/projects.svg?v=20261209_03" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/projects/projects-light.svg?v=20261209_03" />
-  <img width="100%" src="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/projects/projects.svg?v=20261209_03" alt="Featured Projects" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/projects/projects.svg?v=20261222_01" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/projects/projects-light.svg?v=20261222_01" />
+  <img width="100%" src="https://raw.githubusercontent.com/Farrassubahan/Farrassubahan/projects/projects.svg?v=20261222_01" alt="Featured Projects" />
 </picture>
 
 </div>
