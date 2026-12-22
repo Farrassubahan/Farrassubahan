@@ -40,6 +40,7 @@ THEMES = {
             "CSS": "#F472B6",
             "PowerShell": "#60A5FA",
             "Shell": "#A3E635",
+            "Dockerfile": "#38BDF8",
             "Batchfile": "#FBBF24",
             "Other": "#94A3B8",
         },
@@ -73,6 +74,7 @@ THEMES = {
             "CSS": "#DB2777",
             "PowerShell": "#2563EB",
             "Shell": "#65A30D",
+            "Dockerfile": "#0284C7",
             "Batchfile": "#D97706",
             "Other": "#64748B",
         },
@@ -108,6 +110,12 @@ def lang_color(lang: str, idx: int, th: dict) -> str:
 def tag_color(tag: str, th: dict) -> str:
     low = tag.lower()
     lang = th["LANG"]
+    if any(k in low for k in ("zero-trust", "security", "tunnel")):
+        return th["GREEN"]
+    if any(k in low for k in ("cloudflare", "grafana", "prometheus")):
+        return lang["HTML"]
+    if any(k in low for k in ("docker", "nginx", "container")):
+        return th["TEAL"]
     if any(k in low for k in ("laravel", "blade")):
         return lang["Blade"]
     if any(k in low for k in ("php", "jwt", "cli")):
