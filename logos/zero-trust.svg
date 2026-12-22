@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="g_zt_border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="g_zt_shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="22" fill="#09131F"/>
+  <rect x="2" y="2" width="96" height="96" rx="20" fill="none" stroke="url(#g_zt_border)" stroke-width="3" stroke-opacity="0.75"/>
+  <path d="M50 16L76 26v21c0 16.5-11 30.5-26 36-15-5.5-26-19.5-26-36V26l26-10z" fill="url(#g_zt_shield)" stroke="url(#g_zt_border)" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="39" y="45" width="22" height="16" rx="4" fill="#09131F" stroke="#34D399" stroke-width="2.8"/>
+  <path d="M44 45v-5a6 6 0 0 1 12 0v5" fill="none" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="50" cy="53" r="2.6" fill="#FB923C"/>
+</svg>
